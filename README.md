@@ -40,5 +40,9 @@ copies under `SYSTEM/PLUG/BLUE` as `txt.bin`, `md.bin` and `markdown.bin`.
 DS Style by FrankieT19. Original Blue and Omega kernel source by EZ-FLASH.
 PogoShell integration in DS Style was inherited from Simple by Sterophonick.
 Thai language support by aidiadayo. Contributions by Merkin and tindmackey.
-See [LICENSE](LICENSE) and [GPL-3.0](licenses/GPL-3.0.txt). The source for
-the bundled GB/GBC emulator is in `emusrc/ds-style`.
+
+## License
+
+DS Style kernel code is licensed under the [Apache License 2.0](LICENSE). FrankieT19's GBA-specific additions first published in v8.x are also available under Apache-2.0, including the in-game menu, hold-to-exit and rebindable shortcuts, return-to-launcher routines, pending-save presentation, loading ring, and the DS Style integration code for matching GB/GBC controls. This additional permission applies to those additions in the previously published v8.x versions as well; earlier licence grants are not revoked.
+
+Third-party code, artwork and audio retain their original terms. This permission does not relicense third-party material. The bundled GB/GBC emulator is a separate executable and retains its upstream terms, including those of its GPL-licensed LZO component. The source is in `emusrc/ds-style`; the GPL text is retained in `licenses/GPL-3.0.txt`.
